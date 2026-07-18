@@ -51,14 +51,6 @@ A **Student Performance Tracker Dashboard** developed using **Power BI** to anal
 
 ---
 
-## 📸 Dashboard Preview
-
-### Dashboard Screenshot
-
-> *(Add your Power BI dashboard screenshot here.)*
-
----
-
 ## 🚀 Future Enhancements
 
 - Add predictive analytics using Machine Learning
